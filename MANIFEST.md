@@ -1,6 +1,6 @@
 # Static page file manifest
 
-Published EA026 page. The TVM model table uses the existing responsive table component. The other 19 page files retain their approved bytes. MANIFEST.md excludes itself from this table.
+Published EA026 page. The TVM model table uses the existing responsive table component; its source links wrap as an ordinary paragraph. The other 19 page files retain their approved bytes. MANIFEST.md excludes itself from this table.
 
 | Path | Bytes | SHA-256 | Role |
 | --- | ---: | --- | --- |
@@ -8,7 +8,7 @@ Published EA026 page. The TVM model table uses the existing responsive table com
 | `birefnet-astronaut.png` | 791555 | `88431cd9653ccd539741b555fb0a46b61558b301d4110412b5bc28b5e3ea6cb5` | Retained NASA photograph of Eileen Collins; direct NASA source linked on the page. |
 | `birefnet-cutout.png` | 535494 | `5b7234a381a04b892c71926b684825af4625280befabc7620194ad11d07c2fd2` | Retained actual BiRefNet HR800 output on the NASA photograph. |
 | `birefnet-mask.png` | 11495 | `134fe261132e0d10278900b6744e19ece3825746dd11f827fa792a883d8c1f33` | Retained actual BiRefNet HR800 output on the NASA photograph. |
-| `index.html` | 213744 | `6929df67a441ef8645d0bb9d035d826e040d298293a4333a8cb0083aea602bc5` | Published EA026 bindings and full TVM description with responsive model table. |
+| `index.html` | 213766 | `c7a090a35e5cdac1ffeaf1de2274739e63495d6ab88f1e3d057194644d2e8c80` | Published EA026 bindings and full TVM description with responsive model table. |
 | `omdet-astronaut.png` | 592099 | `482d53053add4e2fd6650c6946846220c27290f7b96789cddb9094cefbd150b0` | Annotated OmDet-Turbo output saved by the Pascal example from the NASA Eileen Collins photograph. |
 | `README.md` | 1017 | `bd73720e573d795bb501b4e01dfc31abb3d36b86f26a490ea95d0edccfa6b919` | Release scope, retained legacy routes, and validation boundaries. |
 | `vision-birefnet.webp` | 445980 | `079063755d48dbce9692e18057273e9e5c6693c2f2006e8730e7a5869e8917d2` | Page asset or configuration retained byte for byte from the baseline. |
