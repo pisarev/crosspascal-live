@@ -1,6 +1,6 @@
 # Static page file manifest
 
-Published EA026 page with the owner-approved CrossPascal Engine development announcement and news entry. The announcement reports results only for tests completed so far and leaves the TVM release available. The other 19 page files retain their approved bytes. MANIFEST.md excludes itself from this table.
+Published EA026 page with the CrossPascal Engine development update using the existing workbench disclosure component. The news entry and current TVM downloads remain available. The other 19 page files retain their approved bytes. MANIFEST.md excludes itself from this table.
 
 | Path | Bytes | SHA-256 | Role |
 | --- | ---: | --- | --- |
@@ -8,7 +8,7 @@ Published EA026 page with the owner-approved CrossPascal Engine development anno
 | `birefnet-astronaut.png` | 791555 | `88431cd9653ccd539741b555fb0a46b61558b301d4110412b5bc28b5e3ea6cb5` | Retained NASA photograph of Eileen Collins; direct NASA source linked on the page. |
 | `birefnet-cutout.png` | 535494 | `5b7234a381a04b892c71926b684825af4625280befabc7620194ad11d07c2fd2` | Retained actual BiRefNet HR800 output on the NASA photograph. |
 | `birefnet-mask.png` | 11495 | `134fe261132e0d10278900b6744e19ece3825746dd11f827fa792a883d8c1f33` | Retained actual BiRefNet HR800 output on the NASA photograph. |
-| `index.html` | 215012 | `cd46a14cb67201a215f776088a45274279b2c095849c984314ff60589e153c95` | EA026 page with the CrossPascal Engine development announcement and news entry. |
+| `index.html` | 214965 | `796fd5b10e842c22f4102a8613161e1d298400d113b5093d28ee2f27629709f4` | EA026 page with the Engine update in the shared workbench disclosure style. |
 | `omdet-astronaut.png` | 592099 | `482d53053add4e2fd6650c6946846220c27290f7b96789cddb9094cefbd150b0` | Annotated OmDet-Turbo output saved by the Pascal example from the NASA Eileen Collins photograph. |
 | `README.md` | 1017 | `bd73720e573d795bb501b4e01dfc31abb3d36b86f26a490ea95d0edccfa6b919` | Release scope, retained legacy routes, and validation boundaries. |
 | `vision-birefnet.webp` | 445980 | `079063755d48dbce9692e18057273e9e5c6693c2f2006e8730e7a5869e8917d2` | Page asset or configuration retained byte for byte from the baseline. |
