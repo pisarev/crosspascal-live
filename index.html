@@ -742,6 +742,10 @@ html{--bg:#f6f4f0;--panel:#fff;--ink:#151b25;--muted:#505a69;--accent:#2446c7;--
 .yolo-kit-picker label{font-size:.9rem;font-weight:600}
 .yolo-kit-picker select{max-width:100%;min-height:44px;padding:8px 12px;border:1px solid var(--muted);border-radius:var(--control-radius);background:#fffdf7;color:var(--ink);font:1rem/1.4 var(--sans)}
 .yolo-kit-picker output{font-size:.84rem;color:var(--muted)}
+.engine-announcement{margin:24px 0;padding:clamp(16px,3vw,26px);border:1px solid var(--line);border-left:3px solid var(--accent);background:var(--panel);overflow-wrap:anywhere}
+.engine-announcement h2{font-size:clamp(1.5rem,3vw,2rem);margin:8px 0 12px}
+.engine-announcement p{max-width:80ch;color:var(--muted)}
+.engine-announcement p+p{margin-top:10px}
 </style></head>
 <body class="workbench">
 <header><div class="wrap mast"><div class="mast-brand"><a class="brand" href="#">CrossPascal</a>
@@ -751,7 +755,7 @@ html{--bg:#f6f4f0;--panel:#fff;--ink:#151b25;--muted:#505a69;--accent:#2446c7;--
 <main><div class="wrap topics">
 <div class="topic-intro"><strong>Run models <mark>without installing Python</mark>.</strong><p>Windows x64 | Delphi 13.2 | Lazarus 4.8</p></div>
 <details class="project-news" id="news">
-  <summary><span class="news-label">News</span><span class="news-latest">EA026: full TVM language bundles</span><span class="news-toggle" aria-hidden="true"></span></summary>
+  <summary><span class="news-label">News</span><span class="news-latest">CrossPascal Engine is in development</span><span class="news-toggle" aria-hidden="true"></span></summary>
   <ol role="list">
     <li><time datetime="2026-11-11">11 Nov 2026</time>
       <h3>EA019 adds CUDA bundles</h3>
@@ -784,6 +788,7 @@ html{--bg:#f6f4f0;--panel:#fff;--ink:#151b25;--muted:#505a69;--accent:#2446c7;--
     <li><time datetime="2026-11-25">25 Nov 2026</time><h3>YoloModels in EA024</h3><p>Run 23 YOLO profiles from seven model families on CPU or NVIDIA CUDA: classification, object detection, instance and semantic segmentation, pose, oriented detection and depth estimation. Dedicated kits prepare all profiles for the selected device.</p><div class="news-links"><a href="?topic=yolo#start-yolo-models">Try YoloModels</a><a href="#gpu-compatibility">GPU requirements</a><a href="https://github.com/pisarev/crosspascal/releases/tag/early-access-024-r1">EA024-r1 downloads</a></div></li>
 <li><time datetime="2026-11-26">26 Nov 2026</time><h3>YoloModels in EA025</h3><p>Choose from 115 profiles across the available n, s, m, b, l and x sizes. Prepare one size or all sizes for CPU or NVIDIA CUDA.</p><div class="news-links"><a href="?topic=yolo#start-yolo-models">Choose a model size</a><a href="https://github.com/pisarev/crosspascal/releases/tag/early-access-025">EA025 downloads</a></div></li>
 <li><time datetime="2026-11-27">27 Nov 2026</time><h3>Lazarus packages and runtime fixes in EA025-r1</h3><p>The source package contains four Lazarus runtime packages. The revised SDK improves external dependency lookup and Unicode file access. Native libraries and models are prepared separately.</p><div class="news-links"><a href="https://github.com/pisarev/crosspascal/releases/download/early-access-025-r1/CrossPascal-OPM-ea025-r1.zip">Lazarus package archive</a><a href="https://github.com/pisarev/crosspascal/releases/download/early-access-025-r1/CrossPascal.json">OPM descriptor</a><a href="https://github.com/pisarev/crosspascal/releases/tag/early-access-025-r1">EA025-r1 downloads</a></div></li><li><time datetime="2026-12-11">11 Dec 2026</time><h3>Full TVM language bundles in EA026</h3><p>Prepare eleven language bundles for CPU or CUDA, including Gemma 4. Use the native media inputs supported by each model, plus document, video, and live-input adapters.</p><div class="news-links"><a href="#full-tvm-models">Bundle guide and downloads</a><a href="https://github.com/pisarev/crosspascal/releases/tag/early-access-026">EA026 release</a></div></li>
+<li><time datetime="2026-12-14">14 Dec 2026</time><h3>CrossPascal Engine is in development</h3><p>A new language model runtime uses CUDA directly. Tests so far show substantially faster inference than our TVM implementation.</p><div class="news-links"><a href="?topic=language#crosspascal-engine">Read the development note</a></div></li>
 </ol>
 </details>
 <aside aria-labelledby="prepare-title" class="prepare-feature"><div class="prepare-main"><div class="prepare-copy">
@@ -866,6 +871,12 @@ html{--bg:#f6f4f0;--panel:#fff;--ink:#151b25;--muted:#505a69;--accent:#2446c7;--
 </article>
 </div>
 <p class="access-note"><a href="https://github.com/pisarev/crosspascal/releases/tag/early-access-025-r1">EA025-r1 downloads</a> are publicly available without a GitHub account. Model licences and hardware requirements are listed with each bundle. This page shows recorded examples; inference runs locally in the desktop apps.</p>
+<aside class="engine-announcement" id="crosspascal-engine" aria-labelledby="engine-announcement-title">
+<div class="label">In development</div>
+<h2 id="engine-announcement-title">CrossPascal Engine</h2>
+<p>CrossPascal Engine is in development as the next-generation language model runtime for CrossPascal, using CUDA directly. In the tests completed so far, it runs substantially faster than our TVM implementation.</p>
+<p>Model-by-model results and hardware details will accompany its release. The current TVM release remains available.</p>
+</aside>
 <details class="section-disclosure examples-disclosure gpu-reference" id="full-tvm-models">
 <summary><h2 id="full-tvm-models-title">Full TVM language bundles.</h2><span class="disclosure-description">Eleven CPU and CUDA packages, with full model inputs.</span></summary>
 <div class="disclosure-body gpu-body">
